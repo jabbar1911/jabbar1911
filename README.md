@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:FF2D20&height=220&section=header&text=Shaik%20Abdul%20Jabbar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=PHP%20/%20Laravel%20Developer%20%7C%20Python%20Developer&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:FF2D20&height=220&section=header&text=Shaik%20Abdul%20Jabbar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Python%20%7C%20Laravel&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://www.linkedin.com/in/shaik-abdul-jabbar/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/jabbar1911"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
