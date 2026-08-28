@@ -152,56 +152,82 @@ Detects phishing and malicious links using a Random Forest classifier trained on
 
 <table>
 <tr>
-<td width="70">🎓</td>
-<td>
+<td valign="top" width="50">
 
-**B.Tech in Computer Science & Engineering** — KL Deemed to be University  
-`2021 – 2025` • **CGPA: 9.05 / 10**
+🎓
+
+</td>
+<td valign="top">
+
+<b>B.Tech in Computer Science & Engineering</b><br>
+KL Deemed to be University
+
+<br>
+
+<code>2021 – 2025</code> &nbsp; <b>CGPA: 9.05 / 10</b>
 
 </td>
 </tr>
 
 <tr>
-<td width="70">📚</td>
-<td>
+<td valign="top" width="50">
 
-**Higher Secondary Education (MPC)** — Sarada Educational Institution  
-`2019 – 2021` • **81%**
+📖
+
+</td>
+<td valign="top">
+
+<b>Higher Secondary Education (MPC)</b><br>
+Sarada Educational Institution
+
+<br>
+
+<code>2019 – 2021</code> &nbsp; <b>81%</b>
 
 </td>
 </tr>
 
 <tr>
-<td width="70">🏫</td>
-<td>
+<td valign="top" width="50">
 
-**Secondary School Education** — Ravindra Bharathi Public School  
-`2018 – 2019` • **CGPA: 8.5 / 10**
+🏫
+
+</td>
+<td valign="top">
+
+<b>Secondary School Education</b><br>
+Ravindra Bharathi Public School
+
+<br>
+
+<code>2018 – 2019</code> &nbsp; <b>CGPA: 8.5 / 10</b>
 
 </td>
 </tr>
 </table>
 
-
 ---
+
 
 ### 💼 Experience
 
 <table>
 <tr>
-<td width="70">🏢</td>
-<td>
 
-**Python Full Stack Developer Trainee** — Codegnan IT Solutions Pvt Ltd
+<td width="60%" valign="top">
+
+**💻 Python Full Stack Developer Trainee**  
+**Codegnan IT Solutions Pvt Ltd**
+
 `July 2025 – February 2026`
 
-- Developed web applications using Python and Flask
-- Built REST APIs and database-driven applications
-- Worked with MySQL, HTML, CSS, JavaScript, and Bootstrap
-- Implemented authentication and CRUD functionality
-- Practiced Git, debugging, Agile, and SDLC concepts
+• Developed web applications using **Python, Flask & MySQL**  
+• Built **REST APIs, CRUD functionality & database-driven applications**  
+• Worked with **HTML, CSS, JavaScript & Bootstrap**  
+• Practiced **Git, debugging, Agile & SDLC** through practical projects
 
 </td>
+
 </tr>
 </table>
 
@@ -223,12 +249,38 @@ Detects phishing and malicious links using a Random Forest classifier trained on
 
 ### 🎯 Current Focus
 
-- 🔨 Building applications with **Laravel & PHP**
-- 📚 Improving **Laravel backend development**
-- 🗄️ Learning advanced **MySQL & database design**
-- 🔌 Building **REST APIs**
-- ☁️ Exploring **cloud deployment**
-- 🤖 Exploring **AI/ML applications**
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+**🐘 Laravel & PHP**  
+> Building web applications with Laravel and improving backend development.
+
+**🗄️ Database Development**  
+> Strengthening MySQL, database relationships, and query handling.
+
+**🔌 API Development**  
+> Building REST APIs, CRUD operations, and authentication systems.
+
+</td>
+
+<td width="50%" valign="top">
+
+**🐍 Python & Flask**  
+> Building backend applications and working with RESTful services.
+
+**☁️ Deployment**  
+> Learning application deployment and cloud fundamentals.
+
+**🤖 AI/ML Integration**  
+> Exploring practical ways to integrate ML into web applications.
+
+</td>
+
+</tr>
+</table>
+
 
 ---
 
